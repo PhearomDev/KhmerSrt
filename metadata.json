@@ -1,0 +1,5 @@
+{
+  "name": "Khmer SRT Generator",
+  "description": "An AI-powered tool to automatically generate .srt subtitle files from Khmer MP3 audio, following specific formatting rules.",
+  "requestFramePermissions": []
+}
